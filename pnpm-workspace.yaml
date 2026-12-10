@@ -3,6 +3,7 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - matsci-parse
   - mc-react-library
+  - brillouinzone-visualizer
 # matsci-parse imports moyo-wasm, which vite.config excludes from pre-bundling.
 # Vite resolves that import from the app root, so link it there too.
 publicHoistPattern:

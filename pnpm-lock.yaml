@@ -8,18 +8,18 @@ importers:
 
   .:
     dependencies:
-      bz-visualizer:
-        specifier: file:vendor/bz-visualizer-0.0.1.tgz
-        version: file:vendor/bz-visualizer-0.0.1.tgz(react@18.3.1)(three@0.187.0)
+      brillouinzone-visualizer:
+        specifier: ^1.0.0
+        version: 1.0.0(react@18.3.1)(three@0.187.0)
       matsci-parse:
-        specifier: 0.18.23
-        version: 0.18.23
+        specifier: 0.18.32
+        version: 0.18.32
       mc-react-header:
         specifier: 0.7.2
         version: 0.7.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       mc-react-library:
-        specifier: ^0.7.12
-        version: 0.7.12(matsci-parse@0.18.23)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: ^0.7.14
+        version: 0.7.14(matsci-parse@0.18.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       mc-react-structure-visualizer:
         specifier: ^0.11.1
         version: 0.11.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -737,20 +737,19 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  browserslist@4.29.0:
-    resolution: {integrity: sha512-3GSvyjvDI4Dur1Meg2BekJquu5uF+9R9a1+5M1Mde192eZoXbeXjzgOsgqPS2V8D5wrrip0gR5Hf/GhWQ9ZzaA==}
-    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
-    hasBin: true
-
-  bz-visualizer@file:vendor/bz-visualizer-0.0.1.tgz:
-    resolution: {integrity: sha512-Pa5UbE4Lh8brus2SyQ1Fz5gMIkLMmerhb5AUY+1e1BqGfA2r5lC3d2XID1WDlLNyJpCV+Nff2fFts1VjoDUtqQ==, tarball: file:vendor/bz-visualizer-0.0.1.tgz}
-    version: 0.0.1
+  brillouinzone-visualizer@1.0.0:
+    resolution: {integrity: sha512-3kglSv/DzkP739GippkrqTqjMvaYqVEac13AOy8Y/jbutsatGyXogx8Q+JcTDz20Y0nIgyMFwR/cX84jwPu8/w==}
     peerDependencies:
       react: '>=18'
       three: '>=0.170.0'
     peerDependenciesMeta:
       react:
         optional: true
+
+  browserslist@4.29.0:
+    resolution: {integrity: sha512-3GSvyjvDI4Dur1Meg2BekJquu5uF+9R9a1+5M1Mde192eZoXbeXjzgOsgqPS2V8D5wrrip0gR5Hf/GhWQ9ZzaA==}
+    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
+    hasBin: true
 
   caniuse-lite@1.0.30001810:
     resolution: {integrity: sha512-TITQPUkaz+aVk5GL6NhOdwk1aEaNTSDPsGFWrTuhKGtjTF70jL/Oht2W4c6rXUe5fu7Ie19VIahAXHIIiWWNeg==}
@@ -949,8 +948,8 @@ packages:
     engines: {node: '>= 18'}
     hasBin: true
 
-  matsci-parse@0.18.23:
-    resolution: {integrity: sha512-uMjkszF+WOl3N1jFCp5njDRG9rKZOBVa2WpQBn0HeWaeJmIGcqbdKnwyY1riA1gXPFeg41GMlQ6zhTaoRBjqEg==}
+  matsci-parse@0.18.32:
+    resolution: {integrity: sha512-esYP7VQ8OsDBspO693OcvWsckBZN+dz3R++H+8PVpYAVQCixUtkjJIa5dV5WeHMBxkqp+e6MZ7vMxJ8PolpEzA==}
 
   matsci-parse@0.8.4:
     resolution: {integrity: sha512-mQ2KF8XEfHPJWfJoF2I3O7QRUHZs/Q4Gzz9D5tahqeXVCauiiSh1VgCMi6SzXI1dyS7k2nyb0v2/0v7VPZZhWw==}
@@ -964,8 +963,8 @@ packages:
       react: ^18.2.0
       react-dom: ^18.2.0
 
-  mc-react-library@0.7.12:
-    resolution: {integrity: sha512-t6Jsm/CowO9v6IwIudhLIQAA16tdNqg0WTRftdCCcDx9hjWGjNqxncMNN+UQYs2CdZA+Pq6dbntpJBmK6Y4E7A==}
+  mc-react-library@0.7.14:
+    resolution: {integrity: sha512-mrgGAAYWNrbFfCLX+HyZ9++u/hNAwuyG+74PSaxzTL1+lqNuRatgZKLvs9/5qlGXfGXX8ahG+5Df3dK6eGF9Ow==}
     peerDependencies:
       matsci-parse: '>=0.18.9'
       react: ^18.2.0
@@ -1681,6 +1680,12 @@ snapshots:
 
   baseline-browser-mapping@2.11.25: {}
 
+  brillouinzone-visualizer@1.0.0(react@18.3.1)(three@0.187.0):
+    dependencies:
+      three: 0.187.0
+    optionalDependencies:
+      react: 18.3.1
+
   browserslist@4.29.0:
     dependencies:
       baseline-browser-mapping: 2.11.25
@@ -1688,12 +1693,6 @@ snapshots:
       electron-to-chromium: 1.5.433
       node-releases: 2.0.56
       update-browserslist-db: 1.3.3(browserslist@4.29.0)
-
-  bz-visualizer@file:vendor/bz-visualizer-0.0.1.tgz(react@18.3.1)(three@0.187.0):
-    dependencies:
-      three: 0.187.0
-    optionalDependencies:
-      react: 18.3.1
 
   caniuse-lite@1.0.30001810: {}
 
@@ -1861,7 +1860,7 @@ snapshots:
       tiny-emitter: 2.1.0
       typed-function: 4.2.2
 
-  matsci-parse@0.18.23:
+  matsci-parse@0.18.32:
     dependencies:
       '@spglib/moyo-wasm': 0.21.0
       txml: 6.0.3
@@ -1878,9 +1877,9 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  mc-react-library@0.7.12(matsci-parse@0.18.23)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  mc-react-library@0.7.14(matsci-parse@0.18.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
-      matsci-parse: 0.18.23
+      matsci-parse: 0.18.32
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 

@@ -11,8 +11,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "bz-visualizer": "file:vendor/bz-visualizer-0.0.1.tgz",
-    "matsci-parse": "0.18.23",
+    "brillouinzone-visualizer": "^1.0.0",
+    "matsci-parse": "0.18.32",
     "mc-react-header": "0.7.2",
     "mc-react-library": "^0.7.14",
     "mc-react-structure-visualizer": "^0.11.1",
